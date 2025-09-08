@@ -1,0 +1,7 @@
+spring:
+  application :Registration2
+mail:
+  host: https://smtp.gmail.com
+  port: 8083
+server:
+  port : 8084
